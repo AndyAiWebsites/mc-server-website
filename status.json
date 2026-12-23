@@ -1,15 +1,15 @@
 {
   "host": "della-workload.tun.ply.gg",
   "port": 25565,
-  "online": true,
-  "updatedAt": "2026-12-22T20:39:20.759Z",
-  "version": "Offline",
+  "online": false,
+  "updatedAt": "2026-12-23T00:46:54.630Z",
+  "version": null,
   "protocol": null,
-  "motd": "There is no server at this address",
+  "motd": null,
   "players": {
     "online": 0,
     "max": 0,
     "names": []
   },
-  "error": null
+  "error": "connect ENETUNREACH 2602:fbaf:800::d6:25565 - Local (:::0)"
 }
